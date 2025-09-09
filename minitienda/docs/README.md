@@ -16,7 +16,7 @@ MiniTienda es una aplicación de escritorio en Python para la gestión de una ti
 
 1. Clona el repositorio:
    ```
-   git clone https://github.com/IaraAquino/minitienda.git
+   git clone https://github.com/IaraAquino/minitienda1.0.git
    ```
 2. Ejecuta la aplicación:
    ```
