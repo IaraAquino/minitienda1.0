@@ -1,0 +1,19 @@
+{
+    "cliente": "Ana",
+    "fecha": "2025-09-08 16:53:52",
+    "medio_pago": "tarjeta",
+    "totales": {
+        "bruto": 1200000.0,
+        "descuento": 180000.0,
+        "neto": 1020000.0
+    },
+    "items": [
+        {
+            "id": 101,
+            "nombre": "Notebook 14\"",
+            "precio_unitario": 1200000.0,
+            "cantidad": 1,
+            "subtotal": 1200000.0
+        }
+    ]
+}

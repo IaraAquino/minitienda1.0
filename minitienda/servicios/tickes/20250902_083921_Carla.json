@@ -1,0 +1,19 @@
+{
+    "cliente": "Carla",
+    "fecha": "2025-09-02 08:39:21",
+    "medio_pago": "efectivo",
+    "totales": {
+        "bruto": 45000.0,
+        "descuento": 0.0,
+        "neto": 45000.0
+    },
+    "items": [
+        {
+            "id": 103,
+            "nombre": "Auriculares",
+            "precio_unitario": 45000.0,
+            "cantidad": 1,
+            "subtotal": 45000.0
+        }
+    ]
+}

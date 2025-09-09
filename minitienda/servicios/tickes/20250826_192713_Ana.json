@@ -1,0 +1,19 @@
+{
+    "cliente": "Ana",
+    "fecha": "2025-08-26 19:27:13",
+    "medio_pago": "efectivo",
+    "totales": {
+        "bruto": 25000.0,
+        "descuento": 3750.0,
+        "neto": 21250.0
+    },
+    "items": [
+        {
+            "id": 102,
+            "nombre": "Mouse inalámbrico",
+            "precio_unitario": 25000.0,
+            "cantidad": 1,
+            "subtotal": 25000.0
+        }
+    ]
+}
